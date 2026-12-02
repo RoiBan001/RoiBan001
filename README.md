@@ -13,7 +13,7 @@
 
 Desarrollador backend con **más de 2.5 años de experiencia** construyendo APIs REST, integraciones con sistemas ERP y flujos de autenticación/autorización.
 
-- 🔭 Actualmente: **Software Developer en Skuad Company**, trabajando con **Intime Desarrollos Informáticos S.L.** (España) en el ERP **iGEO** y sus módulos: desarrollo, implementación y búsqueda de bugs.
+- 🔭 Actualmente: **Software Developer en iGEO ERP**, trabajando con **Intime Desarrollos Informáticos S.L.** (España) en el ERP **iGEO** y sus módulos: desarrollo, implementación y búsqueda de bugs.
 - 🔐 Me interesa la **seguridad de aplicaciones**: OWASP Top 10, pruebas con Burp Suite, OWASP ZAP y Nikto.
 - ☁️ Ahora mismo estoy profundizando en **AWS, Terraform, Kubernetes y arquitectura de software**.
 - 🎓 Estudiante de **Ingeniería de Software**, Fundación Universitaria María Cano.
