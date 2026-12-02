@@ -2,7 +2,7 @@
 <h3 align="center">Backend Developer · Node.js / Nest.js · Java / Spring Boot · AWS · Seguridad de aplicaciones</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/steban-rivera-1565a1346/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/steban-rivera-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://platzi.com/@riveraguillermo632/"><img src="https://img.shields.io/badge/Platzi-98CA3F?style=for-the-badge&logo=platzi&logoColor=white" alt="Platzi"/></a>
   <img src="https://img.shields.io/badge/Medellín,_Colombia-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación"/>
 </p>
