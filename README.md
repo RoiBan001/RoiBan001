@@ -70,8 +70,8 @@ Desarrollador backend con **más de 2.5 años de experiencia** construyendo APIs
 
 | Periodo | Cargo | Empresa |
 |---|---|---|
-| Oct 2026 – hoy | Software Developer | Skuad Company S.A.S · para Intime Desarrollos Informáticos S.L. (iGEO ERP) |
-| Mar 2026 – Oct 2026 | Software Developer | ADVISOR ERP S.A.S: desarrollo, soporte e implementación de iGEO ERP en LATAM con Java |
+| Sep 2026 – Dic 2026 | Software Developer | Skuad Company S.A.S · para Intime Desarrollos Informáticos S.L. (iGEO ERP) |
+| Mar 2026 – Sep 2026 | Software Developer | ADVISOR ERP S.A.S: desarrollo, soporte e implementación de iGEO ERP en LATAM con Java |
 | Sep 2024 – Feb 2026 | Junior Developer | idiLAB S.A.S: APIs REST con Node.js/Nest.js, Keycloak, integración con iGEO ERP |
 | Mar 2024 – Sep 2024 | Practicante de desarrollo | Técnicos en Antioquia (TESA): CRM interno para servicios y rutas |
 
